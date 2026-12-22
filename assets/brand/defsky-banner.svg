@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title">
+  <title id="title">DefSky — Built for people. Driven by innovation.</title>
+  <defs>
+    <radialGradient id="space" cx="30%" cy="80%" r="80%">
+      <stop offset="0" stop-color="#14243D"/>
+      <stop offset="1" stop-color="#080B12"/>
+    </radialGradient>
+  </defs>
+  <rect width="1500" height="500" fill="url(#space)"/>
+  <g transform="translate(85 -37) scale(.57)">
+    <path fill="#F4F7FF" d="M336 335H572C696 335 785 420 785 510C785 617 698 689 572 689H336L420 430L473 479L423 632H572C662 632 725 584 725 510C725 444 663 392 572 392H401Z"/>
+    <path fill="#92C5FF" d="M105 681C310 612 598 532 744 482C868 439 929 401 902 388C876 375 814 378 780 382C870 367 938 370 946 388C961 417 873 459 752 501C581 560 280 638 105 681Z"/>
+  </g>
+  <g fill="#F4F7FF" font-family="DejaVu Sans, sans-serif">
+    <text x="690" y="243" font-weight="700" font-size="94" letter-spacing="12">DEFSKY</text>
+    <text x="695" y="297" font-size="25" letter-spacing="1.2">Built for people. Driven by innovation.</text>
+  </g>
+</svg>
